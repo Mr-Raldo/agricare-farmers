@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Earth-tone agricultural palette */
+    --background: 45 20% 97%;
+    --foreground: 150 25% 12%;
+
+    --card: 45 25% 95%;
+    --card-foreground: 150 25% 12%;
+
+    --popover: 45 20% 97%;
+    --popover-foreground: 150 25% 12%;
+
+    /* Deep forest green */
+    --primary: 152 45% 28%;
+    --primary-foreground: 45 30% 96%;
+
+    /* Warm sand */
+    --secondary: 38 35% 88%;
+    --secondary-foreground: 150 25% 18%;
+
+    /* Light sage */
+    --muted: 120 12% 90%;
+    --muted-foreground: 150 10% 45%;
+
+    /* Golden amber accent */
+    --accent: 38 75% 55%;
+    --accent-foreground: 38 80% 15%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 12% 85%;
+    --input: 120 12% 85%;
+    --ring: 152 45% 28%;
+
+    --radius: 0.75rem;
+
+    /* Sidebar */
+    --sidebar-background: 150 30% 14%;
+    --sidebar-foreground: 45 20% 90%;
+    --sidebar-primary: 38 75% 55%;
+    --sidebar-primary-foreground: 38 80% 15%;
+    --sidebar-accent: 150 25% 20%;
+    --sidebar-accent-foreground: 45 20% 92%;
+    --sidebar-border: 150 20% 22%;
+    --sidebar-ring: 38 75% 55%;
+
+    /* Custom tokens */
+    --success: 142 60% 40%;
+    --success-foreground: 142 60% 96%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 38 92% 12%;
+    --info: 200 70% 45%;
+    --info-foreground: 200 70% 96%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(152 45% 28%), hsl(150 30% 14%));
+    --gradient-golden: linear-gradient(135deg, hsl(38 75% 55%), hsl(28 80% 50%));
+    --gradient-earth: linear-gradient(135deg, hsl(45 25% 95%), hsl(38 35% 88%));
+
+    --shadow-card: 0 4px 20px -4px hsl(150 25% 12% / 0.08);
+    --shadow-elevated: 0 12px 40px -8px hsl(150 25% 12% / 0.15);
+    --shadow-glow: 0 0 30px hsl(38 75% 55% / 0.2);
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+
+  .dark {
+    --background: 150 25% 8%;
+    --foreground: 45 20% 92%;
+
+    --card: 150 20% 12%;
+    --card-foreground: 45 20% 92%;
+
+    --popover: 150 20% 12%;
+    --popover-foreground: 45 20% 92%;
+
+    --primary: 142 50% 45%;
+    --primary-foreground: 150 30% 8%;
+
+    --secondary: 150 15% 18%;
+    --secondary-foreground: 45 20% 90%;
+
+    --muted: 150 15% 16%;
+    --muted-foreground: 120 10% 55%;
+
+    --accent: 38 75% 55%;
+    --accent-foreground: 38 80% 96%;
+
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 150 15% 20%;
+    --input: 150 15% 20%;
+    --ring: 142 50% 45%;
+
+    --sidebar-background: 150 30% 6%;
+    --sidebar-foreground: 45 20% 88%;
+    --sidebar-primary: 38 75% 55%;
+    --sidebar-primary-foreground: 38 80% 15%;
+    --sidebar-accent: 150 20% 14%;
+    --sidebar-accent-foreground: 45 20% 90%;
+    --sidebar-border: 150 20% 12%;
+    --sidebar-ring: 38 75% 55%;
+
+    --shadow-card: 0 4px 20px -4px hsl(0 0% 0% / 0.3);
+    --shadow-elevated: 0 12px 40px -8px hsl(0 0% 0% / 0.5);
+    --shadow-glow: 0 0 30px hsl(38 75% 55% / 0.15);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .text-gradient-hero {
+    background: var(--gradient-hero);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .text-gradient-golden {
+    background: var(--gradient-golden);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .bg-gradient-golden {
+    background: var(--gradient-golden);
+  }
+  .bg-gradient-earth {
+    background: var(--gradient-earth);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+}
